@@ -9,10 +9,11 @@
 <p align="center">
   <a href="https://www.linkedin.com/in/mubinmodi/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="mailto:modi.mu@northeastern.edu"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+  <a href="https://github.com/mubinmodi/mubinmodi/blob/main/Mubin_Modi_Resume.pdf"><img src="https://img.shields.io/badge/Resume-PDF-0B7285?style=for-the-badge&logo=readthedocs&logoColor=white" alt="Resume (PDF)"></a>
   <img src="https://img.shields.io/badge/MS-Northeastern_University-C8102E?style=for-the-badge" alt="MS, Northeastern University">
 </p>
 
-I build AI systems end to end: agents that coordinate and explain their decisions, vision pipelines that run on live camera feeds, and data products that ship with a real front end and a real deployment. I finished my Master's at Northeastern and I'm working on applied ML problems in healthcare, safety and public data.
+I build AI systems end to end: agents that coordinate and explain their decisions, vision pipelines that run on live camera feeds, and data products that ship with a real front end and a real deployment. I'm an AI Engineer at Apriqot, with an MS from Northeastern, working on applied ML problems in healthcare, safety and public data.
 
 ```python
 mubin = {
@@ -22,6 +23,21 @@ mubin = {
     "open_to":  "ML / AI engineering roles",
 }
 ```
+
+## 💼 Experience
+
+| Role | What I did |
+|:--|:--|
+| **AI Engineer** · Apriqot<br/><sub>Oct 2026 – present</sub> | Interactive 3D analytics platform (FastAPI, DuckDB, deck.gl) for synthetic-population demographics and health-risk estimates; household placement that cut allocation error 38% on held-out blocks |
+| **AI Engineer** · Humanitarians AI<br/><sub>Jul 2026 – Oct 2026</sub> | LLM agent that decides whether AI-drawn organ contours in radiation therapy are clinically usable; controller/tool split so MedGemma picks steps and deterministic tools compute every metric |
+| **ML Engineer** · Decompute<br/><sub>Jan 2025 – Jun 2025</sub> | RAG pipelines, custom tools and an agent orchestrator for enterprise workflows; gold datasets and automated evals; fine-tuned SLMs served with vLLM and Triton |
+| **Software Engineer** · CitiusTech<br/><sub>Nov 2021 – Mar 2023</sub> | Ingestion backbone moving 2M+ patient records a month into PostgreSQL and MongoDB with Airflow; MLOps pipelines; clinical imaging model services on Amazon EKS |
+
+🎓 **M.S. Computer Science Engineering (Data Science)**, Northeastern University · 2023 – 2025 · GPA 3.75
+
+<p align="center">
+  <a href="https://github.com/mubinmodi/mubinmodi/blob/main/Mubin_Modi_Resume.pdf"><img src="https://img.shields.io/badge/📄_Download_full_resume-0B7285?style=for-the-badge" alt="Download full resume"></a>
+</p>
 
 ## 🚀 Latest Work
 
